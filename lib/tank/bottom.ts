@@ -178,7 +178,7 @@ export class CorySim implements Group {
     if (n === this.laidFor) return
     this.laidFor = n
     const sizes: number[] = []
-    for (let left = n; left > 0;) {
+    for (let left = n; left > 0; ) {
       const s = Math.min(left, this.rng() < 0.45 ? 3 : this.rng() < 0.7 ? 2 : 1)
       sizes.push(s)
       left -= s

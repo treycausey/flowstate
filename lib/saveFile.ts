@@ -2,7 +2,9 @@ import { isIos, isTauri } from '@/lib/tauri'
 import { downloadText } from '@/lib/export'
 
 export type SaveResult =
-  { kind: 'saved'; where: string } | { kind: 'cancelled' } | { kind: 'downloaded' }
+  | { kind: 'saved'; where: string }
+  | { kind: 'cancelled' }
+  | { kind: 'downloaded' }
 
 /**
  * Save text as a file the user can reach.
